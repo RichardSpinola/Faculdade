@@ -1,41 +1,45 @@
 # UCSAL ADS
 
-Repositório com as atividades, exercícios e projetos desenvolvidos ao longo do curso de **Análise e Desenvolvimento de Sistemas** na UCSAL.
+Repositório com as atividades, exercícios e projetos do curso de **Análise e Desenvolvimento de Sistemas** na UCSAL, feitos por [Richard Spinola (@RichardSpinola)](https://github.com/RichardSpinola), muitos deles em dupla com [Arthur Bigdêdd (@ArthurBigdedd)](https://github.com/ArthurBigdedd).
 
 ## Estrutura
 
-Organização por **semestre > disciplina > tipo de atividade**. Cada atividade tem um `README.md` com o enunciado e o código Java em `src/`.
+Organização por **semestre > disciplina > tipo de trabalho**:
+
+- `projeto-final/` — o projeto final da disciplina, com README explicando o trabalho
+- `em-dupla/` — atividades feitas pelo Richard e pelo Arthur juntos
+- `individual-richard/` e `individual-arthur/` — atividades individuais de cada um
 
 ```
 1-semestre/
 └── LPA/
-    ├── atividades-individuais/
-    │   ├── 01-contador-pares-impares/
-    │   ├── 02-lista-condicional/
-    │   └── 03-revisao-modulos-vetores/
-    └── atividades-em-dupla/
-        ├── 01-modulos-soma-subtracao/
-        ├── 02-modulos-com-retorno/
-        └── 03-leia-dados-funcionario/
+    ├── projeto-final/          Simulador de Carrinho de Compras (dupla)
+    ├── em-dupla/               3 atividades
+    ├── individual-richard/     3 atividades
+    └── individual-arthur/      2 atividades
 2-semestre/
-└── (em andamento)
+├── POO/projeto-final/          Controle de Estoque (dupla)
+├── SO/projeto-final/           Simuladores de Sistemas Operacionais (dupla)
+└── Front-end/projeto-final/    Top 10 Distribuições Linux (dupla)
 ```
 
-Índice com links e assuntos de cada atividade: [1-semestre/LPA](1-semestre/LPA).
+Índices: [1º semestre](1-semestre) · [2º semestre](2-semestre)
 
 ## Como executar
 
-Precisa de um JDK (17 ou mais recente). Dentro da pasta `src/` de uma atividade:
+Os trabalhos em Java precisam de um JDK (17 ou mais recente). Cada README mostra o comando certo; na maioria, dentro da pasta `src/`:
 
 ```bash
 javac -encoding UTF-8 *.java
 java NomeDaClasse
 ```
 
+O projeto de Front-end abre direto no navegador pelo `index.html`.
+
+## Histórico
+
+Os projetos finais e as atividades do Arthur vieram de repositórios separados e foram trazidos para cá com o histórico de commits completo, mantendo o autor e a data de cada commit.
+
 ## Créditos
 
-Atividades feitas em dupla têm o colega creditado como colaborador do repositório, no README da atividade e via `Co-authored-by` nos commits.
-
-## Projeto em destaque
-
-O simulador de carrinho de compras, desenvolvido em dupla com [@ArthurBigdedd](https://github.com/ArthurBigdedd), tem repositório próprio: [simulador-carrinho-compras-java](https://github.com/RichardSpinola/simulador-carrinho-compras-java).
+Os trabalhos em dupla citam o Arthur no README de cada um, e os commits dele aparecem com o nome dele.

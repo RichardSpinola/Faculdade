@@ -1,11 +1,18 @@
-# Controle de Estoque – Trabalho Prático de POO
+# Projeto final de POO — Controle de Estoque
 
-Sistema em Java que controla o estoque de uma loja de roupas e acessórios.
-Trabalho da disciplina de Programação Orientada a Objetos (ADS – UCSAL), Prof.ª Christianne Orrico Dalforno.
+**Disciplina:** Programação Orientada a Objetos (POO), 2º semestre de ADS, UCSAL, Prof.ª Christianne Orrico Dalforno  
+**Tipo:** projeto final em dupla com [Arthur (@ArthurBigdedd)](https://github.com/ArthurBigdedd)  
+**Linguagem:** Java (console)
 
-## Como funciona
+## Sobre o projeto
 
-O sistema tem 5 produtos. A cada venda, o estoque é atualizado e, se ficar abaixo do mínimo, é reposto até o máximo.
+Sistema que controla o estoque de uma loja de roupas e acessórios. São 5 produtos: a cada venda o estoque é atualizado e, se ficar abaixo do mínimo, é reposto até o máximo. Usa herança, classe abstrata e polimorfismo, já que cada tipo de produto vende de um jeito.
+
+## Enunciado
+
+_A adicionar._
+
+## Classes
 
 | Classe | O que faz |
 | --- | --- |
@@ -17,14 +24,14 @@ O sistema tem 5 produtos. A cada venda, o estoque é atualizado e, se ficar abai
 
 ## Como executar
 
-Na pasta do projeto:
-
 ```bash
-javac -d out src/*.java
+javac -encoding UTF-8 -d out src/*.java
 java -cp out App
 ```
 
-## Equipe
+## Autores
 
-- Richard Spinola
-- Arthur Bigdêdd
+- Richard Spinola ([@RichardSpinola](https://github.com/RichardSpinola))
+- Arthur Bigdêdd ([@ArthurBigdedd](https://github.com/ArthurBigdedd))
+
+O histórico de commits veio do repositório original `ProjetoFinalPoo`.
