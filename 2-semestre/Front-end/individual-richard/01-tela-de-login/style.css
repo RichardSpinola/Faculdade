@@ -1,0 +1,65 @@
+body {
+    background-image: url(assets/fundo.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+}
+
+.telaLogin {
+    width: 400px;
+    height: fit-content;
+    margin: auto;
+    margin-top: 250px;
+    background-color: rgba(140, 185, 183, 0.856);
+    border-radius: 10px;
+    box-shadow: 0 6px 10px;
+    border-style: solid;
+    border-width: 2.5px;
+    padding: 20px;
+}
+
+.titulo {
+    text-align: center;
+    margin-top: 10%;
+    margin-bottom: 10%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: xx-large;
+    font-weight: bold;
+}
+
+.mensagem {
+    color: darkred;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+    white-space: pre-line;
+}
+
+.linha {
+    margin: 5px;
+}
+
+.lbl {
+    display: inline-block;
+    min-width: 50px;
+}
+
+.campoLogin, .campoSenha {
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    font-size: medium;
+}
+
+.enviar {
+    display: block;
+    width: 120px;
+    padding: 8px;
+    margin: auto;
+    background-color: wheat;
+    color: black;
+    border-radius: 5px;
+}

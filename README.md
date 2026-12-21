@@ -20,7 +20,9 @@ Organização por **semestre > disciplina > tipo de trabalho**:
 2-semestre/
 ├── POO/projeto-final/          Controle de Estoque (dupla)
 ├── SO/projeto-final/           Simuladores de Sistemas Operacionais (dupla)
-└── Front-end/projeto-final/    Top 10 Distribuições Linux (dupla)
+└── Front-end/
+    ├── projeto-final/          Top 10 Distribuições Linux (dupla)
+    └── individual-richard/     1 atividade (tela de login)
 ```
 
 Índices: [1º semestre](1-semestre) · [2º semestre](2-semestre)
@@ -34,7 +36,7 @@ javac -encoding UTF-8 *.java
 java NomeDaClasse
 ```
 
-O projeto de Front-end abre direto no navegador pelo `index.html`.
+Os trabalhos de Front-end abrem direto no navegador pelo `index.html`.
 
 ## Histórico
 
