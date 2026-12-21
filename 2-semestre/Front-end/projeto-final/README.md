@@ -10,7 +10,13 @@ O trabalho pedia um top 10 de algo escolhido pelo grupo, e a dupla escolheu dist
 
 ## Enunciado
 
-_A adicionar._
+Resumo do enunciado da atividade:
+
+- Criar uma página HTML com o **TOP 10** de um tema escolhido pela equipe (por exemplo, jogos ou filmes).
+- A página podia seguir o template sugerido pelo professor (PAG_TRANSICOES, sobre transições em CSS) ou ser feita do zero.
+- Trabalho em equipe, com as equipes definidas em outra atividade da disciplina. Só um integrante entrega.
+- Entrega: um arquivo ZIP com a pasta da página (HTML, CSS, JS e o que mais for preciso) e um comentário particular com o número da equipe na planilha.
+- Não teve apresentação: o professor exibiu as páginas de todos para a turma na última aula antes da prova.
 
 ## Arquivos
 
