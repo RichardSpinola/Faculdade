@@ -8,10 +8,6 @@
 
 Carrinho de compras no terminal com um catálogo pré-carregado de 5 produtos (nome, preço e estoque). O usuário vê o catálogo, escolhe um produto, informa a quantidade e adiciona ao carrinho, que guarda tudo até a compra ser finalizada.
 
-## Enunciado
-
-_A adicionar._
-
 ## O que o trabalho pedia e como foi atendido
 
 - **Estruturas de seleção:** menu com `switch` (Catálogo, Compra, Exibir carrinho, Editar compra, Finalizar compra).

@@ -4,13 +4,9 @@
 **Tipo:** individual, feita por [Richard (@RichardSpinola)](https://github.com/RichardSpinola)  
 **Tecnologias:** HTML, CSS e JavaScript
 
-## Enunciado
+## O que a atividade pedia
 
-Resumo do enunciado da atividade:
-
-- Replicar uma tela de login tradicional mostrada num vídeo da atividade, feita com três arquivos pequenos de HTML, CSS e JavaScript.
-- Podia consultar a web, livros ou usar IA, e se basear no modelo anexo à atividade.
-- Atividade individual, entregue como um ZIP com a pasta do trabalho.
+Replicar, sozinho, uma tela de login tradicional mostrada num vídeo, usando HTML, CSS e JavaScript.
 
 ## Sobre a página
 

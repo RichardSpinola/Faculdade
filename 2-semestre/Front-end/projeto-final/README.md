@@ -8,15 +8,9 @@
 
 O trabalho pedia um top 10 de algo escolhido pelo grupo, e a dupla escolheu distribuições Linux. Cada distro é um card que abre com `<details>`, com logo, uma parte "Sobre" e a opinião da dupla. A página é responsiva, com `@media`, e tem um rodapé com a equipe.
 
-## Enunciado
+## O que o trabalho pedia
 
-Resumo do enunciado da atividade:
-
-- Criar uma página HTML com o **TOP 10** de um tema escolhido pela equipe (por exemplo, jogos ou filmes).
-- A página podia seguir o template sugerido pelo professor (PAG_TRANSICOES, sobre transições em CSS) ou ser feita do zero.
-- Trabalho em equipe, com as equipes definidas em outra atividade da disciplina. Só um integrante entrega.
-- Entrega: um arquivo ZIP com a pasta da página (HTML, CSS, JS e o que mais for preciso) e um comentário particular com o número da equipe na planilha.
-- Não teve apresentação: o professor exibiu as páginas de todos para a turma na última aula antes da prova.
+Uma página HTML com o TOP 10 de um tema escolhido pela equipe, podendo usar o template de transições em CSS do professor. O professor exibiu as páginas para a turma na última aula.
 
 ## Arquivos
 
