@@ -1,6 +1,6 @@
 # UCSAL ADS
 
-Repositório onde [Richard Spinola (@RichardSpinola)](https://github.com/RichardSpinola) e [Arthur Bigdêdd (@ArthurBigdedd)](https://github.com/ArthurBigdedd) guardam as atividades, exercícios e projetos de cada semestre do curso de **Análise e Desenvolvimento de Sistemas** na UCSAL. Muitos trabalhos foram feitos em dupla pelos dois, e cada um também tem uma pasta com as suas atividades individuais. O repositório fica na conta do Richard, mas é dos dois: ambos usam para guardar as atividades do semestre.
+Repositório de [Richard Spinola (@RichardSpinola)](https://github.com/RichardSpinola) e [Arthur Bigdêdd (@ArthurBigdedd)](https://github.com/ArthurBigdedd) com as atividades, exercícios e projetos do curso de **Análise e Desenvolvimento de Sistemas** na UCSAL, separados por semestre. Muitos foram feitos em dupla, e cada um tem também uma pasta com os individuais.
 
 ## Estrutura
 
